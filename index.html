@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le chat qui bouge — Jeu Luis</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #1a1a2e;
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #eee;
+    }
+    h1 {
+      margin-bottom: 0.5rem;
+      font-size: 1.5rem;
+    }
+    p {
+      margin-bottom: 1rem;
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+    #game-container {
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>🐱 Le chat qui bouge</h1>
+  <p>Clique n’importe où pour que le chat aille à cet endroit !</p>
+  <div id="game-container"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "jeu-luis",
+  "version": "1.0.0",
+  "description": "A simple point-and-click cat game with PixiJS",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pixi.js": "^8.5.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
